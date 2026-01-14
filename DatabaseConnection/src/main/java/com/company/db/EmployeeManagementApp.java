@@ -8,11 +8,6 @@ package com.company.db;
 
 // File: EmployeeManagementApp.java
 
-import com.company.db.DatabaseConnection;
-import com.company.db.EmployeeDAO;
-import com.company.db.UserDAO;
-import com.company.db.Employee;
-import com.company.db.User;
 import java.io.*;
 import java.math.BigDecimal;
 import java.net.*;
@@ -415,7 +410,8 @@ public class EmployeeManagementApp {
         html.append("        \n");
         html.append("        <footer>\n");
         html.append("            <p>Employee Management System v1.0 | Built with Java & MySQL</p>\n");
-        html.append("            <p>© 2024 Company Inc. All rights reserved.</p>\n");
+        html.append("            <p>Developed by: Kipyegon Milton: kipyegonmilton@gmail.com</p>\n");
+        html.append("            <p>© 2026 Company Inc. All rights reserved.</p>\n");
         html.append("        </footer>\n");
         html.append("    </div>\n");
         html.append("</body>\n");
